@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!319 &31900000
+AvatarMask:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Dragon_TailControl
+  m_Mask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+  m_Elements:
+  - m_Path: 
+    m_Weight: 1
+  - m_Path: Dragon_LowPoly
+    m_Weight: 0
+  - m_Path: Dragon_Rig
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/hind_upper.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/hind_upper.L/hind_lower.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/hind_upper.L/hind_lower.L/hind_foot.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/hind_upper.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/hind_upper.R/hind_lower.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/hind_upper.R/hind_lower.R/hind_foot.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/fore_upper.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/fore_upper.L/fore_lower.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/fore_upper.L/fore_lower.L/fore_foot.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/fore_upper.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/fore_upper.R/fore_lower.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/fore_upper.R/fore_lower.R/fore_foot.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/neck_01
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/neck_01/neck_02
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/neck_01/neck_02/head_aim
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/neck_01/neck_02/head_aim/SOCKET_FireBreath
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.L/wing_elbow.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.L/wing_elbow.L/wing_wrist.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.L/wing_elbow.L/wing_wrist.L/wing_finger_front.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.L/wing_elbow.L/wing_wrist.L/wing_finger_mid.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.L/wing_elbow.L/wing_wrist.L/wing_finger_rear.L
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.R/wing_elbow.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.R/wing_elbow.R/wing_wrist.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.R/wing_elbow.R/wing_wrist.R/wing_finger_front.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.R/wing_elbow.R/wing_wrist.R/wing_finger_mid.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/spine_01/spine_02/chest/wing_shoulder.R/wing_elbow.R/wing_wrist.R/wing_finger_rear.R
+    m_Weight: 0
+  - m_Path: Dragon_Rig/root/pelvis/tail_01
+    m_Weight: 1
+  - m_Path: Dragon_Rig/root/pelvis/tail_01/tail_02
+    m_Weight: 1
+  - m_Path: Dragon_Rig/root/pelvis/tail_01/tail_02/tail_03
+    m_Weight: 1
+  - m_Path: Dragon_Rig/root/pelvis/tail_01/tail_02/tail_03/tail_04
+    m_Weight: 1
+  - m_Path: Dragon_Rig/root/pelvis/tail_01/tail_02/tail_03/tail_04/tail_tip
+    m_Weight: 1
